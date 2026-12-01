@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Klauer 归纳推理认知训练室 · Denktraining Studio</title>
-  <meta name="description" content="基于德国教育心理学家 Karl Josef Klauer 公开归纳推理理论（2×3六维矩阵与元认知脚手架）设计的前端即开即用认知迁移训练网站。" />
+  <title>Klauer 归纳推理实验训练室 v2.0 · Denktraining Experimental Protocol</title>
+  <meta name="description" content="严格对齐 Karl Josef Klauer 归纳推理实验协议（120题/10课时课程、盲题型策略定向、错题引导自纠、建构式分类与重排、规则外显化验证、自动脚手架渐隐与前后测对照）的纯前端网站。" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -13,129 +13,111 @@
       <button class="brand" id="brandHomeBtn" type="button" aria-label="返回主页">
         <span class="brand-mark">KJ</span>
         <span>
-          <span class="brand-title">Klauer 归纳推理认知训练室</span>
-          <span class="brand-sub">Denktraining Studio · 2×3 认知结构与元认知脚手架</span>
+          <span class="brand-title">Klauer 归纳推理实验训练室 v2.0</span>
+          <span class="brand-sub">Experimental Protocol Edition · 120题标准课程 · 引导自纠 · 规则外显化</span>
         </span>
       </button>
 
       <nav class="nav-tabs" aria-label="主导航">
-        <button class="nav-btn active" data-view="home" type="button">训练大厅</button>
-        <button class="nav-btn" data-view="profile" type="button">成长档案</button>
-        <button class="nav-btn" data-view="theory" type="button">理论说明</button>
+        <button class="nav-btn active" data-view="home" type="button">实验课程</button>
+        <button class="nav-btn" data-view="profile" type="button">前后测与档案</button>
+        <button class="nav-btn" data-view="theory" type="button">协议对照说明</button>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <!-- ==================== VIEW 1: HOME ==================== -->
+    <!-- ==================== VIEW 1: HOME / PROTOCOL DASHBOARD ==================== -->
     <section id="view-home">
-      <div class="hero">
-        <div class="card hero-main">
-          <div>
-            <span class="eyebrow">Karl Josef Klauer · Inductive Reasoning Training</span>
-            <h1>训练底层的归纳思维结构，而不只是刷具体题型</h1>
-            <p class="hero-desc">
-              依据克劳尔（K. J. Klauer）公开发表的<strong>归纳推理 2×3 理论矩阵</strong>与<strong>认知学徒制元认知辅导框架</strong>设计。
-              通过「对象属性 vs 对象关系」与「求同、求异、同异整合」的系统性比较训练，覆盖图形、数字与日常概念三种表征，促进可跨领域应用的远迁移能力。
-            </p>
-          </div>
-          <div class="hero-badges">
-            <span class="mini-pill">✓ 6 大归纳推理维度全覆盖</span>
-            <span class="mini-pill">✓ 3 级元认知脚手架（渐隐辅导）</span>
-            <span class="mini-pill">✓ 唯一解程序化生成</span>
-            <span class="mini-pill">✓ 纯前端离线即开即用</span>
-          </div>
-        </div>
-
-        <div class="card launch-box">
-          <div>
-            <h2>开始一节标准综合训练课</h2>
-            <p style="margin:4px 0 12px;font-size:13px;color:var(--ink-muted);">
-              按克劳尔教学顺序生成 12 题（6 大维度各 2 题），结束后生成六维雷达图与迁移诊断。
-            </p>
-
-            <div class="control-grid">
-              <div class="field">
-                <label for="homeLevel">难度层级</label>
-                <select id="homeLevel">
-                  <option value="1">L1 · 基础清晰</option>
-                  <option value="2" selected>L2 · 进阶复合</option>
-                  <option value="3">L3 · 高阶抽象</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="homeModality">刺激表征</label>
-                <select id="homeModality">
-                  <option value="mixed" selected>混合迁移（图/数/词）</option>
-                  <option value="figural">纯几何图形</option>
-                  <option value="numeric">纯数字符号</option>
-                  <option value="verbal">日常概念优先</option>
-                </select>
-              </div>
-            </div>
-          </div>
-
-          <div class="toggle-row">
-            <div>
-              <strong>元认知辅导模式（推荐）</strong>
-              <span>开启 3 级渐进脚手架与解题策略复盘</span>
-            </div>
-            <label class="switch" aria-label="切换元认知辅导模式">
-              <input type="checkbox" id="homeCoachingToggle" checked />
-              <span class="slider"></span>
-            </label>
-          </div>
-
-          <button class="btn btn-primary" id="startGuidedBtn" type="button">
-            开始 12 题综合训练 →
-          </button>
+      <div class="card protocol-banner">
+        <div>
+          <span class="eyebrow">Klauer &amp; Phye (1994, 2008) · 严格实验协议版 v2.0</span>
+          <h1>前测基线 → 10 课时（120 题）引导发现干预 → 后测迁移验证</h1>
+          <p>
+            完整落地克劳尔实验方案的 5 项核心机制：<strong>① 10 课时 × 12 题（6×20）螺旋课程</strong>、<strong>② 盲题型策略先选</strong>、<strong>③ 答错不公布答案而是引导自我修正</strong>、<strong>④ 建构式归类/四格表/序列修复 + 规则外显化防盲猜</strong>、<strong>⑤ 随掌握度自动脚手架渐隐（Fading）与前后测双雷达对照</strong>。
+          </p>
         </div>
       </div>
 
+      <!-- 3-Phase Experimental Roadmap -->
+      <div class="protocol-phases">
+        <div class="phase-card">
+          <div>
+            <span class="phase-step">Phase 1 · 实验前测</span>
+            <h3>无提示基线评估（Pre-Test）</h3>
+            <p>12 题全盲题型、零脚手架、单次作答，记录训练前 6 维归纳推理初始水平。</p>
+          </div>
+          <div class="phase-stat" id="pretestStat">尚未完成前测</div>
+          <button class="btn btn-outline" id="startPretestBtn" type="button">开始 12 题前测 →</button>
+        </div>
+
+        <div class="phase-card highlight">
+          <div>
+            <span class="phase-step">Phase 2 · 核心干预（6 × 20 = 120 题）</span>
+            <h3>10 课时标准训练课程</h3>
+            <p>阶段 I 具象引入（L1–3）→ 阶段 II 规则建构（L4–7）→ 阶段 III 盲题型抽象迁移与渐隐（L8–10）。</p>
+          </div>
+          <div class="phase-stat" id="curriculumStat">已完成 0 / 10 课时（0 / 120 题）</div>
+          <button class="btn btn-primary" id="startNextLessonBtn" type="button">开始第 1 课 →</button>
+        </div>
+
+        <div class="phase-card">
+          <div>
+            <span class="phase-step">Phase 3 · 迁移后测</span>
+            <h3>平行后测对照（Post-Test）</h3>
+            <p>12 题平行盲测，生成<strong>前测 vs 后测双多边形雷达叠加图</strong>与 Δ 增益报告。</p>
+          </div>
+          <div class="phase-stat" id="posttestStat">尚未完成后测</div>
+          <button class="btn btn-teal" id="startPosttestBtn" type="button">开始 12 题后测 →</button>
+        </div>
+      </div>
+
+      <!-- 10-Lesson Interactive Curriculum -->
       <div class="section-header">
         <div>
-          <h2>克劳尔 2×3 归纳推理矩阵（点击任意模块进入专项实验室）</h2>
-          <p>纵轴区分比较对象（属性 vs 关系），横轴区分认知操作（求同 / 求异 / 同异整合）。</p>
+          <h2>10 课时 × 12 题实验课程表（点击任意课时进入或复练）</h2>
+          <p>每类归纳操作严格分配 20 题（总计 120 题）；第 8–10 课自动启用全盲题型与策略先选。</p>
         </div>
       </div>
+      <div class="curriculum-grid" id="curriculumGrid"></div>
 
-      <div class="klauer-matrix" id="klauerMatrix">
-        <!-- Populated dynamically by app.js -->
-      </div>
-
-      <div class="method-strip">
-        <div class="method-item">
-          <h3><span>1.</span> 启发式 vs 分析式双策略</h3>
-          <p>面对新题，先用全局直觉提出假设（启发式）；若卡壳或不确定，立刻切换到「逐维比较清单」（分析式），杜绝盲猜。</p>
+      <!-- Interactive 2x3 Klauer Matrix (Facet Lab) -->
+      <div class="section-header">
+        <div>
+          <h2>自由专项实验室（2×3 归纳矩阵 · 实时显示各维度渐隐阶段）</h2>
+          <p>点击任意模块按当前参数无限练习；系统会根据你近 5 题的真掌握率自动推进脚手架渐隐。</p>
         </div>
-        <div class="method-item">
-          <h3><span>2.</span> 脚手架与渐隐（Fading）</h3>
-          <p>辅导区按「定向提示 → 分析核对表 → 规则示范」逐层解锁。随着熟练度提高，主动减少脚手架依赖，完成能力内化。</p>
-        </div>
-        <div class="method-item">
-          <h3><span>3.</span> 跨表征远迁移设计</h3>
-          <p>同一归纳操作在几何图形、数字符号与生活概念间交替呈现，帮助你剥离表层题材，真正掌握可迁移的思维结构。</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== VIEW 2: TRAINING WORKSPACE ==================== -->
-    <section id="view-train" class="hidden">
-      <div class="session-bar">
-        <div class="session-meta" id="sessionMetaPills"></div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <select id="practiceLevelSelect" class="hidden" aria-label="切换专项难度" style="padding:6px 9px;border-radius:8px;border:1px solid var(--border-strong);font-size:12.5px;font-weight:600;background:#fff;">
+        <div class="lab-toolbar">
+          <select id="labLevel" aria-label="专项难度">
             <option value="1">L1 基础</option>
-            <option value="2">L2 进阶</option>
+            <option value="2" selected>L2 进阶</option>
             <option value="3">L3 高阶</option>
           </select>
-          <select id="practiceModalitySelect" class="hidden" aria-label="切换刺激表征" style="padding:6px 9px;border-radius:8px;border:1px solid var(--border-strong);font-size:12.5px;font-weight:600;background:#fff;">
-            <option value="mixed">混合表征</option>
+          <select id="labModality" aria-label="专项表征">
+            <option value="mixed" selected>混合表征</option>
             <option value="figural">几何图形</option>
             <option value="numeric">数字符号</option>
             <option value="verbal">日常概念</option>
           </select>
-          <button class="btn btn-outline btn-sm" id="exitSessionBtn" type="button">退出训练</button>
+          <label class="lab-check">
+            <input type="checkbox" id="labConstructive" checked />
+            含建构式任务
+          </label>
+          <label class="lab-check">
+            <input type="checkbox" id="labBlind" />
+            盲题型先辨策略
+          </label>
+        </div>
+      </div>
+      <div class="klauer-matrix" id="klauerMatrix"></div>
+    </section>
+
+    <!-- ==================== VIEW 2: TRAINING / ASSESSMENT WORKSPACE ==================== -->
+    <section id="view-train" class="hidden">
+      <div class="session-bar">
+        <div class="session-meta" id="sessionMetaPills"></div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button class="btn btn-outline btn-sm" id="exitSessionBtn" type="button">退出返回</button>
         </div>
       </div>
 
@@ -147,64 +129,96 @@
         <div class="card puzzle-card">
           <p class="puzzle-prompt" id="puzzlePrompt"></p>
 
+          <!-- Step 1: Blind Mode Strategy Orientation Gate -->
+          <div class="orientation-gate hidden" id="orientationGate">
+            <div class="orientation-title">
+              <span>🧭 第一步 · 盲题型策略定向（自主判断本题属于哪类归纳操作）</span>
+              <span style="font-size:11.5px;font-weight:600;color:var(--ink-muted);">先观察下方题目与卡片再判断</span>
+            </div>
+            <div class="orientation-rows">
+              <div class="ori-row">
+                <span class="ori-label">审视对象：</span>
+                <button type="button" class="ori-btn" data-ori-comp="attributes">对象属性（单个特征本身）</button>
+                <button type="button" class="ori-btn" data-ori-comp="relations">对象关系（变化/顺序/关联）</button>
+              </div>
+              <div class="ori-row">
+                <span class="ori-label">认知操作：</span>
+                <button type="button" class="ori-btn" data-ori-op="similarity">求同（找共性）</button>
+                <button type="button" class="ori-btn" data-ori-op="difference">求异（找异类/异常）</button>
+                <button type="button" class="ori-btn" data-ori-op="integration">同异整合（多维交叉/矩阵）</button>
+              </div>
+              <div style="display:flex;justify-content:flex-end;margin-top:4px;">
+                <button type="button" class="btn btn-indigo btn-sm" id="confirmOrientationBtn" disabled>确认策略定向，开始作答 →</button>
+              </div>
+            </div>
+            <div class="ori-feedback hidden" id="orientationFeedback"></div>
+          </div>
+
+          <!-- Stimulus Display Stage -->
           <div class="stimulus-stage hidden" id="stimulusStage"></div>
 
-          <div class="options-title" id="optionsTitle">请选择唯一符合规律的选项：</div>
-          <div class="options-grid" id="optionsGrid"></div>
+          <!-- Answer / Constructive Interaction Area -->
+          <div id="answerInteractionArea">
+            <div class="options-title" id="optionsTitle"></div>
+            <div class="options-grid" id="optionsGrid"></div>
+            <div class="constructive-actions hidden" id="constructiveActions">
+              <span id="constructiveStatus" style="font-size:12.8px;color:var(--ink-secondary);font-weight:600;"></span>
+              <div style="display:flex;gap:8px;">
+                <button type="button" class="btn btn-outline btn-sm" id="resetConstructiveBtn">重置操作</button>
+                <button type="button" class="btn btn-indigo btn-sm" id="submitConstructiveBtn">检查建构结果</button>
+              </div>
+            </div>
+          </div>
 
+          <!-- Guided Discovery Self-Correction Banner -->
+          <div class="retry-banner hidden" id="retryBanner"></div>
+
+          <!-- Step 2: Rule Articulation Verification (Anti-Guessing) -->
+          <div class="rule-verify-box hidden" id="ruleVerifyBox">
+            <div class="rule-verify-title" id="ruleVerifyPrompt"></div>
+            <div class="rule-choices" id="ruleChoices"></div>
+          </div>
+
+          <!-- Final Mastery Feedback & Next -->
           <div class="feedback-box hidden" id="feedbackBox">
             <div class="feedback-head">
               <strong id="feedbackStatus"></strong>
               <span id="feedbackTime" style="font-size:12px;color:var(--ink-muted);font-family:var(--font-mono);"></span>
             </div>
             <p class="feedback-rule" id="feedbackRule"></p>
-
-            <div class="reflection-bar hidden" id="reflectionBar">
-              <div class="reflection-label">元认知自评：刚才这道题你是如何得出答案的？（点击记录策略）</div>
-              <div class="reflection-chips" id="reflectionChips">
-                <button type="button" class="chip-btn" data-strategy="heuristic">💡 启发式直觉</button>
-                <button type="button" class="chip-btn" data-strategy="analytic">🔍 逐维分析推导</button>
-                <button type="button" class="chip-btn" data-strategy="scaffolded">🧭 借助脚手架理清</button>
-                <button type="button" class="chip-btn" data-strategy="guess">🎲 凭感觉猜/看漏维度</button>
-              </div>
-            </div>
-
             <div class="next-row">
               <button class="btn btn-primary" id="nextQuestionBtn" type="button">下一题 →</button>
             </div>
           </div>
         </div>
 
+        <!-- Metacognitive Coach Sidebar with Adaptive Fading -->
         <aside class="card coach-card" id="coachPanel">
           <div class="coach-head">
             <h3>元认知脚手架</h3>
-            <span class="pill" id="coachModeBadge">辅导模式</span>
+            <span class="pill" id="coachModeBadge">完整引导</span>
           </div>
-          <p class="coach-intro" id="coachIntro">
-            先独立思考 5–10 秒；若遇到阻碍，再逐层解锁提示，训练系统化的比较流程。
-          </p>
-
+          <p class="coach-intro" id="coachIntro"></p>
           <div id="scaffoldTiers"></div>
-
           <div class="kbd-hint">
-            <span><kbd>1</kbd>–<kbd>5</kbd> 选答案</span>
+            <span><kbd>1</kbd>–<kbd>5</kbd> 选卡</span>
             <span><kbd>H</kbd> 解锁提示</span>
-            <span><kbd>Enter</kbd> 下一题</span>
+            <span><kbd>Enter</kbd> 下一步</span>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- ==================== VIEW 3: SESSION SUMMARY ==================== -->
+    <!-- ==================== VIEW 3: SESSION / ASSESSMENT SUMMARY ==================== -->
     <section id="view-summary" class="hidden">
       <div class="section-header">
         <div>
-          <h2>本次训练诊断报告</h2>
+          <h2 id="summaryTitle">本次训练诊断报告</h2>
           <p id="summarySubtitle"></p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn btn-outline btn-sm" id="summaryHomeBtn" type="button">返回大厅</button>
-          <button class="btn btn-primary btn-sm" id="summaryRestartBtn" type="button">再来一轮</button>
+          <button class="btn btn-outline btn-sm" id="summaryHomeBtn" type="button">返回实验课程</button>
+          <button class="btn btn-primary btn-sm" id="summaryNextActionBtn" type="button">继续下一课 →</button>
         </div>
       </div>
 
@@ -212,27 +226,27 @@
 
       <div class="summary-grid">
         <div class="card radar-wrap">
-          <h3 style="margin:0 0 8px;font-size:16px;">六维归纳推理雷达图</h3>
+          <h3 style="margin:0 0 8px;font-size:16px;" id="summaryRadarTitle">六维归纳推理雷达图</h3>
           <div id="summaryRadar"></div>
         </div>
         <div class="card">
-          <h3 style="margin:0 0 14px;font-size:16px;">结构维度拆解（属性 vs 关系 · 求同 / 求异 / 整合）</h3>
+          <h3 style="margin:0 0 14px;font-size:16px;" id="summaryBarsTitle">结构维度与实验指标拆解</h3>
           <div class="bar-list" id="summaryBars"></div>
           <div class="advice-box" id="summaryAdvice"></div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== VIEW 4: PROFILE ==================== -->
+    <!-- ==================== VIEW 4: PROFILE & PRE/POST COMPARISON ==================== -->
     <section id="view-profile" class="hidden">
       <div class="section-header">
         <div>
-          <h2>本地成长档案与迁移记录</h2>
-          <p>所有训练数据均保存在你的浏览器本地（localStorage），无需账号即可持续追踪六维进步。</p>
+          <h2>实验前后测对照与本地成长档案</h2>
+          <p>所有训练进度、10 课时完成度、前后测基线、规则真掌握率与渐隐阶段均本地持久化保存。</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn btn-outline btn-sm" id="exportProfileBtn" type="button">导出 JSON 备份</button>
-          <button class="btn btn-outline btn-sm" id="resetProfileBtn" type="button" style="color:var(--err);">清空本地记录</button>
+          <button class="btn btn-outline btn-sm" id="exportProfileBtn" type="button">导出 JSON 实验数据</button>
+          <button class="btn btn-outline btn-sm" id="resetProfileBtn" type="button" style="color:var(--err);">清空全部记录</button>
         </div>
       </div>
 
@@ -240,47 +254,41 @@
 
       <div class="summary-grid">
         <div class="card radar-wrap">
-          <h3 style="margin:0 0 8px;font-size:16px;">累计六维掌握度雷达图</h3>
+          <h3 style="margin:0 0 6px;font-size:16px;">前测 vs 后测（或累计掌握）雷达对照</h3>
           <div id="profileRadar"></div>
+          <div class="radar-legend" id="profileRadarLegend"></div>
         </div>
         <div class="card">
-          <h3 style="margin:0 0 14px;font-size:16px;">元认知策略分布与脚手架渐隐</h3>
-          <div class="bar-list" id="profileStrategyBars"></div>
+          <h3 style="margin:0 0 14px;font-size:16px;">六维自适应渐隐状态（Adaptive Fading）与规则准确率</h3>
+          <div class="bar-list" id="profileFadingBars"></div>
         </div>
       </div>
 
       <div class="card">
-        <h3 style="margin:0 0 14px;font-size:16px;">近期训练会话记录</h3>
+        <h3 style="margin:0 0 14px;font-size:16px;">实验会话与课时记录</h3>
         <div class="history-list" id="profileHistory"></div>
       </div>
     </section>
 
-    <!-- ==================== VIEW 5: THEORY ==================== -->
+    <!-- ==================== VIEW 5: PROTOCOL REFERENCE ==================== -->
     <section id="view-theory" class="hidden">
-      <div class="card" style="max-width:860px;margin:0 auto;">
-        <span class="eyebrow">Theoretical Reference</span>
-        <h2 style="margin:0 0 12px;font-size:24px;">关于克劳尔归纳推理认知训练（Denktraining）</h2>
-        <p style="color:var(--ink-secondary);font-size:14.5px;">
-          本网站是对德国教育心理学家 <strong>Karl Josef Klauer（1929–2023）</strong> 及其合作者 <strong>Gary D. Phye</strong> 公开发表的归纳推理理论与训练原则的原创前端互动实现，仅供个人思维练习与学习迁移研究参考（并非 Hogrefe 商业出版原版题库）。
-        </p>
-
-        <h3 style="margin:22px 0 8px;font-size:17px;">1. 核心定义</h3>
+      <div class="card" style="max-width:880px;margin:0 auto;">
+        <span class="eyebrow">Experimental Protocol Alignment</span>
+        <h2 style="margin:0 0 12px;font-size:23px;">v2.0 严格实验协议改造清单</h2>
         <p style="color:var(--ink-secondary);font-size:14px;">
-          克劳尔将<strong>归纳推理（Inductive Reasoning）</strong>定义为：通过对对象的<strong>属性（Attributes）</strong>或对象之间的<strong>关系（Relations）</strong>进行<strong>相似性（Similarity）</strong>与<strong>差异性（Difference）</strong>的系统比较，从而发现规律与反常的过程。
+          相比普通刷题网站，本系统严格按照 <strong>Klauer &amp; Phye (1994, 2008)</strong> 与 <strong>Klauer (2011)</strong> 公开实验文献，落实了以下 5 项核心实验控制机制：
         </p>
 
-        <h3 style="margin:22px 0 8px;font-size:17px;">2. 为什么强调“元认知脚手架”？</h3>
-        <p style="color:var(--ink-secondary);font-size:14px;">
-          在《学习迁移：为什么我们学到的往往比教给我们的更多》（<em>Transfer des Lernens</em>, 2011）与 Klauer &amp; Phye (2008) 的元分析中，作者强调：单纯刷题只能带来短暂的近迁移；真正能迁移到流体智力与学科问题解决中的，是<strong>系统比较的程序性策略</strong>与<strong>自我监控的元认知调控</strong>。
-        </p>
-        <ul style="color:var(--ink-secondary);font-size:14px;padding-left:20px;">
-          <li><strong>启发式策略（Heuristic）</strong>：先全局扫描，快速形成规则假设并验证。</li>
-          <li><strong>分析式策略（Analytic）</strong>：当直觉失效时，按维度清单逐一比较属性或关系，系统排除干扰项。</li>
-          <li><strong>认知学徒制（Modeling → Coaching → Scaffolding → Fading）</strong>：先看清思维步骤，再在脚手架辅助下练习，最后逐步撤去提示实现自主迁移。</li>
-        </ul>
+        <ol style="color:var(--ink-secondary);font-size:14px;padding-left:20px;display:flex;flex-direction:column;gap:10px;">
+          <li><strong>120 题 / 10 课时三阶段课程（6 × 20 严格配比）</strong>：每类归纳操作（GE/DI/CC/RR/DR/SC）恰好 20 题，按 <em>Exposition（具象引入）→ Development（规则建构）→ Application（盲题型抽象迁移）</em> 递进，推荐每周 2 次、5 周完成。</li>
+          <li><strong>引导发现与强制自我修正（Guided Discovery &amp; Self-Correction）</strong>：训练中答错绝不直接公布标准答案，而是排除错项并自动弹出对应层级的定向/逐维比较脚手架，引导学习者自己找出正解。</li>
+          <li><strong>盲题型启动与策略定向先选</strong>：在阶段 III（第 8–10 课）及高掌握度自动渐隐阶段隐藏顶部题型标签，要求学习者先自主识别「属性 vs 关系」与「求同 / 求异 / 整合」再作答，直接训练远迁移最关键的策略调用能力。</li>
+          <li><strong>建构式任务 + 规则外显化验证（防盲猜）</strong>：引入「5 选 3 归类建构（GE）」「2×2 交叉表多格放置（CC）」「5 项受损序列互换修复（DR）」三种操作型任务；并且所有训练题答对后需通过<strong>规则外显化核对</strong>，区分“真掌握”与“蒙对”。</li>
+          <li><strong>自适应脚手架渐隐（Adaptive Fading）与前后测基线</strong>：按各维度近 5 题的首次命中率与规则准确率自动从「完整引导 → 半渐隐 → 自主迁移」推进，并通过无提示平行前测/后测双多边形雷达图量化迁移增益。</li>
+        </ol>
 
-        <h3 style="margin:22px 0 8px;font-size:17px;">3. 公开学术文献参考</h3>
-        <ul style="color:var(--ink-secondary);font-size:13.5px;padding-left:20px;">
+        <h3 style="margin:20px 0 8px;font-size:16px;">公开文献依据</h3>
+        <ul style="color:var(--ink-secondary);font-size:13.2px;padding-left:20px;">
           <li>Klauer, K. J., &amp; Phye, G. D. (2008). <em>Inductive Reasoning: A Training Approach</em>. Review of Educational Research, 78(1), 85–123.</li>
           <li>Klauer, K. J. (2011). <em>Transfer des Lernens: Warum wir oft mehr lernen als gelehrt wird</em>. Stuttgart: Kohlhammer.</li>
           <li>Klauer, K. J., &amp; Phye, G. D. (1994). <em>Cognitive Training for Children: A Developmental Program of Inductive Reasoning and Problem Solving</em>. Hogrefe &amp; Huber.</li>
@@ -290,8 +298,8 @@
   </main>
 
   <footer class="footer">
-    <span>Klauer Denktraining Studio · 基于公开归纳推理 2×3 理论矩阵原创实现</span>
-    <span>纯前端运行 · 数据仅保存在本地浏览器</span>
+    <span>Klauer Denktraining Studio v2.0 · 严格实验协议版（非 Hogrefe 商业原版题库）</span>
+    <span>纯前端离线运行 · 数据仅保存在本地浏览器</span>
   </footer>
 
   <script defer src="js/svg.js"></script>
